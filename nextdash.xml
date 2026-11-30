@@ -59,6 +59,15 @@ Support: open an issue on GitHub via the Support link above. Bug reports and fea
   </Overview>
 
   <Changes>
+### v1.35.0 (2026-11-29)
+- Backups: an emergency page, one HTML file with every link that opens without nextDash
+- Pages: restore an earlier state of a page, its links or its layout
+- Server: a bar says when the server is not reachable, and an unexpected error offers Reload and Copy report
+- First start: a new install asks one question, then stays quiet for a few days
+- Keys: a setting turns off single-key shortcuts and keeps those with Ctrl, Alt or Cmd
+- Privacy: NEXTDASH_OFFLINE=1 closes every call nextDash makes on its own
+- Fixes: a second tab no longer overwrites newer changes, and backups no longer have to fit in memory
+
 ### v1.34.0 (2026-11-24)
 - Dashboard: Quick launch, a panel with your bookmarks that opens on Shift+Q, a corner button or circles drawn with the mouse
 - Monitoring: a bookmark can ignore an error, for good or for 30 days, and the tile, the bell, the counts and the alerts stay quiet
@@ -84,14 +93,6 @@ Support: open an issue on GitHub via the Support link above. Bug reports and fea
 - Containers: read, edit, check and run a Compose stack from the Containers view, with backups of each file
 - Bookmarks: reminders on bookmarks, and related links on the preview card
 - Keys: Shift+V opens What's new
-
-### v1.30.0 (2026-11-16)
-- Containers: up to four more Docker hosts, each as a tab above the list, read-only until you allow actions
-- Widgets: five Immich widgets (photos, slideshow, albums, people, status) and a bell row for failed Immich jobs
-- Widgets: a widget can show on every page, as an ordinary copy you move and resize per page
-- Bookmarks: a link dragged in from another window onto a category opens the bookmark form filled in
-- Phone: a Watch feeds switch in More
-- Themes: three more Christmas themes, Snow Globe, Paper Advent and Nutcracker Theatre
   </Changes>
 
   <Category>Tools: Productivity: Network:Web</Category>
@@ -99,7 +100,7 @@ Support: open an issue on GitHub via the Support link above. Bug reports and fea
   <!-- Repository points to Docker Hub (foobar1452/nextdash) rather than GHCR
        so Unraid CA can show Last Update / download stats — GHCR doesn't
        expose the public registry metadata CA relies on for that. -->
-  <Date>2026-11-24</Date>
+  <Date>2026-11-29</Date>
 
   <Config Name="WebUI Port"
           Target="8080"
